@@ -35,8 +35,7 @@ function e($value) {
 <body>
 <div class="container">
     <h1>Library Information System</h1>
-    <p>Manage the books in your school library.</p>
-
+    
     <a class="add" href="create.php">+ Add New Book</a>
 
     <?php if (count($records) > 0): ?>
