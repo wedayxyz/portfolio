@@ -341,11 +341,14 @@ textarea {
 
 /* Projects */
 .project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 22px;
 }
 .project-card {
+  flex: 0 1 calc((100% - 44px) / 3);
+  min-width: 0;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 7px;
@@ -539,11 +542,10 @@ textarea {
     gap: 42px;
   }
   .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
   }
-  .project-card:last-child {
-    grid-column: 1 / -1;
-    width: calc(50% - 11px);
+  .project-card {
+    flex-basis: calc((100% - 22px) / 2);
   }
 }
 
@@ -616,11 +618,10 @@ textarea {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .project-grid {
-    grid-template-columns: 1fr;
+    gap: 18px;
   }
-  .project-card:last-child {
-    grid-column: auto;
-    width: auto;
+  .project-card {
+    flex-basis: 100%;
   }
   .project-body > p:not(.project-number):not(.project-tech) {
     min-height: 0;
