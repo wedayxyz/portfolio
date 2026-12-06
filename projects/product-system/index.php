@@ -18,6 +18,7 @@ function e($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
         h1 { margin-top: 0; }
         a, button { display: inline-block; padding: 8px 12px; margin: 2px; border: 0; border-radius: 4px; text-decoration: none; cursor: pointer; font-size: 14px; }
         .add { background: #1769aa; color: white; }
+        .home-link { background: #e8e8e8; color: #222; }
         .view { background: #e7f1ff; color: #174d80; }
         .edit { background: #fff1cc; color: #765300; }
         .delete { background: #ffe1e1; color: #9b2020; }
@@ -31,6 +32,7 @@ function e($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
 <body>
 <div class="container">
     <h1>Product Information System</h1>
+    <a class="home-link" href="../../index.html#projects">← Back</a>
     <a class="add" href="create.php">+ Add New Product</a>
     <?php if (count($records) > 0): ?>
         <table>
